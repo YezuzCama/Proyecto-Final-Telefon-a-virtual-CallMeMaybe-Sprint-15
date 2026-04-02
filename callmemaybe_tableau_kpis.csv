@@ -1,0 +1,39 @@
+metric,grupo,valor,descripcion
+Total Operadores,General,754,Operadores únicos analizados
+Operadores Eficaces,Clasificacion,346,Cumplen todos los criterios de eficiencia
+Operadores Ineficaces,Clasificacion,408,Incumplen al menos 1 criterio
+Pct Ineficaces,Clasificacion,54.1,Porcentaje del total
+Score 3 (3 criterios),Ineficaces,3,Prioridad critica: intervenir inmediatamente
+Score 2 (2 criterios),Ineficaces,18,Prioridad alta: coaching focalizado
+Score 1 (1 criterio),Ineficaces,387,Seguimiento periodico
+Ineficaces por missed_rate,Criterio,199,Alta tasa de llamadas perdidas (criterio 1)
+Ineficaces por wait_time,Criterio,189,Espera prolongada (criterio 2)
+Ineficaces por outgoing,Criterio,282,Pocas llamadas salientes (criterio 3)
+Missed Rate Eficaces,Comparacion,0.0001,Tasa llamadas perdidas promedio - eficaces
+Missed Rate Ineficaces,Comparacion,0.0324,Tasa llamadas perdidas promedio - ineficaces
+Wait Time Eficaces,Comparacion,24.88,Tiempo espera promedio segundos - eficaces
+Wait Time Ineficaces,Comparacion,85.37,Tiempo espera promedio segundos - ineficaces
+Outgoing Eficaces,Comparacion,239.18,Llamadas salientes promedio - eficaces
+Outgoing Ineficaces,Comparacion,641.28,Llamadas salientes promedio - ineficaces
+Total Registros,Dataset,53902,Registros en telecom_dataset_us.csv
+Total Clientes,Dataset,732,Clientes unicos en telecom_clients_us.csv
+Duplicados Eliminados,Calidad,4900,Duplicados encontrados y eliminados
+Nulos operator_id,Calidad,8172,Registros sin operador asignado (15.16%)
+Registros Salientes,EDA,31917,Registros con direction=out
+Registros Entrantes,EDA,21985,Registros con direction=in
+Llamadas Externas,EDA,47621,Llamadas no internas
+Llamadas Internas,EDA,6164,Llamadas internas
+Llamadas Atendidas,EDA,30334,is_missed_call = FALSE
+Llamadas Perdidas,EDA,23568,is_missed_call = TRUE
+Pct Perdidas,EDA,43.7,Porcentaje de llamadas entrantes perdidas
+Duracion Media,EDA,866.68,Duracion promedio de llamada en segundos
+Espera Media Global,EDA,290.45,Tiempo de espera promedio global en segundos
+H1 p-value,Hipotesis,0.000001,Mann-Whitney U - tasa llamadas perdidas
+H2 p-value,Hipotesis,0.000001,Mann-Whitney U - tiempo de espera
+H3 p-value,Hipotesis,0.999540,Mann-Whitney U - llamadas salientes
+H1 Resultado,Hipotesis,1,1=Rechazar H0  0=No rechazar
+H2 Resultado,Hipotesis,1,1=Rechazar H0  0=No rechazar
+H3 Resultado,Hipotesis,0,1=Rechazar H0  0=No rechazar
+Umbral P75 missed_rate,Umbral,0.0029,Percentil 75 de tasa de llamadas perdidas
+Umbral P75 wait_time,Umbral,55.2,Percentil 75 de tiempo de espera en segundos
+Umbral P25 outgoing,Umbral,18.0,Percentil 25 de llamadas salientes totales
